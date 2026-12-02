@@ -1,16 +1,18 @@
-## Hi there 👋
+#Hey there! 👋
 
-<!--
-**horizonn01/horizonn01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm [Aryan](https://www.linkedin.com/in/agrawalaryan547), a computer science student from India, currently pursuing B.Tech in **Computer Science and Engineering (AI & ML)** at **Vellore Institute of Technology**.
 
-Here are some ideas to get you started:
+I'm an aspiring **Frontend Developer** who enjoys creating websites and web applications. I like turning ideas into simple, useful, and user-friendly experiences.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Tech Stack
+
+**Languages:** Python · Java · C++ · JavaScript
+
+**Frontend:** HTML · CSS · React · Tailwind CSS
+
+### ⚡ A little about me
+
+- 🎓 Computer Science student at Vellore Institute of Technology
+- 💻 Interested in frontend development and building web applications
+- 🏋️ Into gym and fitness
+- 🎮 Enjoy gaming in my free time
