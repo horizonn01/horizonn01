@@ -1,4 +1,4 @@
-#Hey there! 👋
+# Hey there! 👋
 
 I'm [Aryan](https://www.linkedin.com/in/agrawalaryan547), a computer science student from India, currently pursuing B.Tech in **Computer Science and Engineering (AI & ML)** at **Vellore Institute of Technology**.
 
